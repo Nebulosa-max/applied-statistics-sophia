@@ -118,3 +118,37 @@ The required packages are listed in `requirements.txt`.
 
 ```bash
 git clone https://github.com/Nebulosa-max/applied-statistics-sophia.git
+
+```
+
+### 2. Enter the project directory
+
+```bash
+cd applied-statistics-sophia
+```
+
+### 3. Install the required packages
+
+Ensure that Python and Jupyter Notebook are installed. Then install the required Python packages:
+
+```bash
+pip install -r requirements.txt
+```
+
+### 4. Open the notebook
+
+Start Jupyter Notebook:
+
+```bash
+jupyter notebook
+```
+
+Then open `problems.ipynb`.
+
+Alternatively, the notebook can be opened and run directly in Visual Studio Code with the Jupyter extension installed.
+
+### 5. Run the analysis
+
+Run all cells in `problems.ipynb` from top to bottom. The notebook loads the Iris dataset directly through scikit-learn, so no external data files are required.
+
+The notebook should reproduce all statistical results, tables, and visualisations used in the assessment.
